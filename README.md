@@ -1,4 +1,6 @@
 # Advent of Code 2026
+My advent of code solution for 2026 done in Haskell
+
 
 ## Solutions
 
