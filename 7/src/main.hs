@@ -6,6 +6,8 @@ import Data.Map qualified as M
 import Data.SBV
 import Text.ParserCombinators.ReadP
 
+
+--Parsing----------------------------------------------------------------------
 data Instruction
   = DirectPosition String (Int, Int)
   | Offset String (Int, Int) String
@@ -62,6 +64,9 @@ shovelparser =
 
 parse = readP_to_S $ shovelparser <++ directPositionParser <++ offsetparser <++ betweenparser
 
+
+--Part 1 ----------------------------------------------------------------------
+-- Part 1 was solved with this first, now it is also solved with SBV
 type KnownPositions = M.Map String (Int, Int)
 
 buildKnownPositions :: [Instruction] -> KnownPositions
