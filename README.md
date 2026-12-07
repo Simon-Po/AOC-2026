@@ -12,4 +12,5 @@ My advent of code solution for 2026 done in Haskell
 | [3](https://adventofcode.com/2026/day/3) | [Haskell](3/main.hs) |
 | [4](https://adventofcode.com/2026/day/4) | [Haskell](4/main.hs) |
 | [5](https://adventofcode.com/2026/day/5) | [Haskell](5/main.hs) |
+| [6](https://adventofcode.com/2026/day/6) | [Haskell](6/main.hs) |
 <!-- solved:end -->
