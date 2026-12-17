@@ -14,4 +14,5 @@ My Advent of Code 2026 solutions in Haskell and Clojure.
 | [5](https://adventofcode.com/2026/day/5) | [Haskell](5/main.hs) |
 | [6](https://adventofcode.com/2026/day/6) | [Haskell](6/main.hs) |
 | [7](https://adventofcode.com/2026/day/7) | [Haskell](7/src/main.hs) |
+| [8](https://adventofcode.com/2026/day/8) | [Haskell](8/main.hs) |
 <!-- solved:end -->
