@@ -1,5 +1,5 @@
 # Advent of Code 2026
-My advent of code solution for 2026 done in Haskell
+My Advent of Code 2026 solutions in Haskell and Clojure.
 
 
 ## Solutions
@@ -7,7 +7,7 @@ My advent of code solution for 2026 done in Haskell
 <!-- solved:start -->
 | Day | Solution |
 | ---: | :--- |
-| [1](https://adventofcode.com/2026/day/1) | [Haskell](1/main.hs) |
+| [1](https://adventofcode.com/2026/day/1) | [Haskell](1/haskell/main.hs), [Clojure](1/clojure/src/aoc_day1/core.clj) |
 | [2](https://adventofcode.com/2026/day/2) | [Haskell](2/main.hs) |
 | [3](https://adventofcode.com/2026/day/3) | [Haskell](3/main.hs) |
 | [4](https://adventofcode.com/2026/day/4) | [Haskell](4/main.hs) |
